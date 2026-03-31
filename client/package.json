@@ -1,0 +1,11 @@
+
+{
+  "name": "creatorhub-client",
+  "version": "1.0.0",
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "fabric": "^5.3.0"
+  }
+}
